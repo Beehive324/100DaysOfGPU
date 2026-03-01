@@ -2,6 +2,9 @@
 
 __global__ void vector_add(const float* A, const float* B, float* C, int N) {
     int i = blockIdx.x * blockDim.x + threadIdx.x;
+    //blockID is the id of the block
+    //blockDim number of threads in the bloc
+    //threadix is the current thread we work on
 
     // ensure bounds
     if (i < N) {
